@@ -1,48 +1,81 @@
 ﻿<div align="center">
 
-# Hi, I'm Howard 👋
+<!-- Top Dynamic Cyber Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:1E1B4B,100:0EA5E9&height=210&section=header&text=Howard&fontSize=68&fontColor=F8FAFC&fontAlignY=38&desc=AI%20Agent%20%26%20MCP%20Developer%20Tools%20Builder&descAlignY=62&descSize=18&animation=fadeIn" alt="Howard Banner" />
 
-**AI Agent & Lightweight Developer Tools Builder**  
-专注打造极简、开箱即用、零重依赖的 AI Agent 与 MCP 生态工具
+<!-- Dynamic Typing Slogan -->
+<a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Howard+%F0%9F%91%8B+Welcome+to+my+GitHub!;Building+Lightweight+AI+Agent+%26+MCP+Tools;Creator+of+simple-mcp-bridge+(MIT+Open+Source);Minimal+%C2%B7+Direct+%C2%B7+Cross-Platform+First" alt="Typing SVG" />
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-hanhanlaoxiaozi-181717?style=flat-square&logo=github)](https://github.com/hanhanlaoxiaozi)
-[![Focus](https://img.shields.io/badge/Focus-AI%20Agent%20%26%20MCP-0ea5e9?style=flat-square)](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge)
-[![License](https://img.shields.io/badge/Open%20Source-MIT-10b981?style=flat-square)](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/blob/main/LICENSE)
+<br/>
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Howard-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/hanhanlaoxiaozi)
+[![Featured](https://img.shields.io/badge/Featured-simple--mcp--bridge-0EA5E9?style=for-the-badge&logo=probot&logoColor=white)](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge)
+[![Release](https://img.shields.io/badge/Release-v0.1.0-10B981?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/releases/tag/v0.1.0)
+[![License](https://img.shields.io/badge/License-MIT-8B5CF6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/blob/main/LICENSE)
 
 </div>
 
 ---
 
-### 🚀 Featured Project · 精选开源项目
+### ⚡ About Me · 关于我
 
-#### 🔌 [simple-mcp-bridge](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge)
-> **极简轻量 MCP 协议转接桥** — 1 个 JSON 配置文件，让 Claude Code / Codex 直接调用 DeepSeek、Qwen、Ollama 等任意 OpenAI 兼容模型。
+- 🚀 专注打造 **极简、零重依赖、开箱即用** 的 AI Agent 协作与 MCP 生态工具。
+- 🧩 正在探索 **多 Agent 协同工作流**（Antigravity / Codex / Claude Code / DeepSeek）与本地效率自动化。
+- 🛠️ 信奉 **Minimal & Direct**：用最小、最直接的代码解决真实工程痛点，拒绝过度封装。
+- 🌐 **Cross-Platform First**：所有工具优先兼容 Windows、macOS 与 Linux。
 
-- ✅ 纯 Node.js，零重依赖，Windows / macOS / Linux 全兼容
-- ✅ 内置 `--test` 一键连通性自检，实时回显 Token 消耗与耗时
-- ✅ 默认忽略密钥文件防泄露，支持环境变量跨设备覆盖
-- 📦 最新版本：[v0.1.0 Release](https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/releases/tag/v0.1.0) · MIT 开源
+---
+
+### 🔥 Featured Open Source · 精选开源项目
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>🔌 <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">simple-mcp-bridge</a></h3>
+      <p><b>极简轻量 MCP 协议转接桥</b> — 1 个 JSON 配置，让 Claude Code / Codex 直接调用 DeepSeek、通义千问、本地 Ollama 等任意 OpenAI 兼容模型。</p>
+      <ul>
+        <li>⚡ 纯 Node.js，零重依赖，Windows / Mac / Linux 全兼容</li>
+        <li>🧪 内置 <code>npm start -- --test</code> 自检，实时回显 Token 与耗时</li>
+        <li>🔒 默认忽略密钥文件防泄露，支持环境变量跨设备覆盖</li>
+        <li>📦 <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/releases/tag/v0.1.0"><b>下载 v0.1.0</b></a> · MIT 协议开源</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+      <h3>🗺️ Roadmap · 持续迭代中</h3>
+      <ul>
+        <li>✅ <b>v0.1.0</b>：极简 MCP stdio 桥接 + 多模型 Profile + 自检与跨平台脚本</li>
+        <li>🔜 <b>v0.2.0</b>：内置轻量文件读取与本地上下文工具</li>
+        <li>🔜 <b>v0.3.0</b>：网页抓取与结构化查询工具扩展</li>
+        <li>💡 欢迎提交 Issue / PR，一起完善轻量 MCP 生态！</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🛠️ Tech Stack · 技术栈
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,js,ts,python,git,github,vscode,powershell,bash,linux&theme=dark" alt="Tech Stack Icons" />
+  </a>
+</div>
 
 ---
 
-### 🧭 Engineering Principles · 开源理念
+### 📊 GitHub Analytics · 开源动态
 
-- **Minimal & Direct**：用最小、最直接的代码解决真实痛点，拒绝过度封装。
-- **Cross-Platform First**：Windows、macOS、Linux 开箱即用。
-- **Practical AI Workflows**：聚焦真实落地的 AI Agent 协作、MCP 工具链与效率自动化。
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanhanlaoxiaozi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0" alt="Howard's GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=hanhanlaoxiaozi&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F472B6&currStreakLabel=38BDF8" alt="Howard's GitHub Streak" />
+</div>
 
 ---
 
 <div align="center">
-  <sub>⭐️ 如果项目对你有帮助，欢迎点个 Star 支持！</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E1B4B,100:090D16&height=110&section=footer" alt="Footer Wave" />
+  <sub>⭐️ Built by <b>Howard</b> · 如果项目对你有帮助，欢迎点个 Star 支持！</sub>
 </div>
