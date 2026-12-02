@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">
     <img src="./assets/bento.svg" width="100%" alt="Howard — AI Agent & MCP Developer Tools Builder" />
   </a>
@@ -14,17 +14,18 @@
       <h4>🔌 <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">simple-mcp-bridge</a> &nbsp;<code>v0.1.0</code> &nbsp;<code>MIT</code></h4>
       <p>极简轻量 <b>MCP 协议转接桥</b> —— 1 个 JSON 配置文件，让 <b>Claude Code / Codex</b> 直接调用 DeepSeek、通义千问、本地 Ollama 等任意 OpenAI 兼容模型。</p>
       <ul>
-        <li><b>零重依赖</b>：纯 Node.js 实现，Windows / macOS / Linux 全兼容</li>
+        <li><b>轻量依赖</b>：Node.js 22+，提供 Windows / macOS / Linux 启动入口</li>
         <li><b>开箱即测</b>：内置 <code>--test</code> 自检，实时回显 Token 用量与耗时</li>
         <li><b>安全默认</b>：<code>config.json</code> 自动忽略防泄露，支持环境变量跨设备覆盖</li>
       </ul>
     </td>
     <td width="44%" valign="top">
-      <h4>🚀 30-Second Quick Start</h4>
+      <h4>🚀 Quick Start · 快速开始</h4>
       <pre><code>git clone https://github.com/hanhanlaoxiaozi/simple-mcp-bridge.git
 cd simple-mcp-bridge
 npm ci
 cp config.example.json config.json
+# 先填写模型端点和凭据
 npm start -- --test</code></pre>
       <p>
         <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge"><b>查看源码 &rarr;</b></a> &nbsp;|&nbsp;
