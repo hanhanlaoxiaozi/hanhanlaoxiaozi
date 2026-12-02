@@ -1,0 +1,53 @@
+<svg width="1200" height="540" viewBox="0 0 1200 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1200" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="cg1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 120) scale(360 200)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cg2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 400) scale(360 220)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Card 1: Hero Profile (Top Left) -->
+  <rect x="0" y="0" width="740" height="256" rx="22" fill="url(#cbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="740" height="256" rx="22" fill="url(#cg1)"/>
+  <text x="44" y="64" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2">HOWARD  //  OPEN SOURCE</text>
+  <text x="44" y="138" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800">Hi, I'm Howard.</text>
+  <text x="44" y="184" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">AI Agent &amp; Lightweight MCP Developer Tools Builder</text>
+  <text x="44" y="222" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="14">Minimal  ·  Direct  ·  Windows / macOS / Linux</text>
+
+  <!-- Card 2: Status & Philosophy (Top Right) -->
+  <rect x="764" y="0" width="436" height="256" rx="22" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="804" cy="48" r="6" fill="#34D399"/>
+  <text x="822" y="53" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700">BUILDING NOW</text>
+  <text x="798" y="106" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">MCP Ecosystem</text>
+  <text x="798" y="142" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">• Claude Code / Codex Bridges</text>
+  <text x="798" y="174" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">• Multi-Agent Orchestration</text>
+  <text x="798" y="206" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">• Zero-Bloat Local CLI Tools</text>
+
+  <!-- Card 3: Featured Project (Bottom Left) -->
+  <rect x="0" y="280" width="740" height="260" rx="22" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="44" y="330" fill="#A78BFA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">FEATURED REPOSITORY  ·  v0.1.0  ·  MIT</text>
+  <text x="44" y="378" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800">simple-mcp-bridge</text>
+  <text x="44" y="416" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17">1 JSON config to connect Claude Code / Codex to DeepSeek, Qwen &amp; Ollama.</text>
+  <rect x="44" y="444" width="652" height="62" rx="12" fill="#070A12" stroke="#1E293B"/>
+  <text x="68" y="481" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="15">$ npm start -- --test   -&gt;  { "text": "OK", "total_tokens": 10, "elapsed_ms": 287 }</text>
+
+  <!-- Card 4: Tech Stack (Bottom Right) -->
+  <rect x="764" y="280" width="436" height="260" rx="22" fill="url(#cbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="764" y="280" width="436" height="260" rx="22" fill="url(#cg2)"/>
+  <text x="798" y="330" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">CORE STACK</text>
+  <rect x="798" y="356" width="112" height="40" rx="10" fill="#1E293B"/><text x="822" y="381" fill="#F8FAFC" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600">Node.js</text>
+  <rect x="924" y="356" width="128" height="40" rx="10" fill="#1E293B"/><text x="942" y="381" fill="#F8FAFC" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600">TypeScript</text>
+  <rect x="1066" y="356" width="96" height="40" rx="10" fill="#1E293B"/><text x="1098" y="381" fill="#F8FAFC" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600">MCP</text>
+  <rect x="798" y="410" width="106" height="40" rx="10" fill="#1E293B"/><text x="824" y="435" fill="#F8FAFC" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600">Python</text>
+  <rect x="918" y="410" width="118" height="40" rx="10" fill="#1E293B"/><text x="940" y="435" fill="#F8FAFC" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600">DeepSeek</text>
+  <rect x="1050" y="410" width="112" height="40" rx="10" fill="#1E293B"/><text x="1078" y="435" fill="#F8FAFC" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600">Ollama</text>
+  <text x="798" y="498" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="13">github.com/hanhanlaoxiaozi</text>
+</svg>

@@ -1,61 +1,74 @@
 ﻿<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Howard — AI Agent & MCP Developer Tools Builder" />
+  <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">
+    <img src="./assets/bento.svg" width="100%" alt="Howard — AI Agent & MCP Developer Tools Builder" />
+  </a>
 </p>
 
 <br/>
 
-### About
-
-Hi, I'm **Howard**. I build **lightweight, zero-bloat AI Agent workflows and MCP tools** designed to work out of the box across Windows, macOS, and Linux.
-
-- **Focus**: Model Context Protocol (MCP), Multi-Agent orchestration, and practical developer automation.
-- **Philosophy**: Ship the smallest, clearest implementation that solves a real problem — no unnecessary wrappers, no heavy setup.
-
----
-
-### Featured Project
+### ⚡ Featured Open Source · 精选开源项目
 
 <table>
   <tr>
-    <td width="58%" valign="top">
-      <h4><a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">simple-mcp-bridge</a> &nbsp;<code>v0.1.0</code> &nbsp;<code>MIT</code></h4>
-      <p>A minimal Node.js stdio MCP bridge that lets <b>Claude Code</b> and <b>Codex</b> call any OpenAI-compatible model (DeepSeek, Qwen, local Ollama) with a single JSON file.</p>
+    <td width="56%" valign="top">
+      <h4>🔌 <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">simple-mcp-bridge</a> &nbsp;<code>v0.1.0</code> &nbsp;<code>MIT</code></h4>
+      <p>极简轻量 <b>MCP 协议转接桥</b> —— 1 个 JSON 配置文件，让 <b>Claude Code / Codex</b> 直接调用 DeepSeek、通义千问、本地 Ollama 等任意 OpenAI 兼容模型。</p>
       <ul>
-        <li>Zero heavy dependencies — pure Node.js, cross-platform</li>
-        <li>Built-in <code>--test</code> self-check with token usage &amp; latency reporting</li>
-        <li>Safe by default — <code>config.json</code> gitignored + env var overrides</li>
+        <li><b>零重依赖</b>：纯 Node.js 实现，Windows / macOS / Linux 全兼容</li>
+        <li><b>开箱即测</b>：内置 <code>--test</code> 自检，实时回显 Token 用量与耗时</li>
+        <li><b>安全默认</b>：<code>config.json</code> 自动忽略防泄露，支持环境变量跨设备覆盖</li>
       </ul>
     </td>
-    <td width="42%" valign="top">
-      <h4>Quick Start</h4>
-      <pre><code>npm ci
+    <td width="44%" valign="top">
+      <h4>🚀 30-Second Quick Start</h4>
+      <pre><code>git clone https://github.com/hanhanlaoxiaozi/simple-mcp-bridge.git
+cd simple-mcp-bridge
+npm ci
 cp config.example.json config.json
 npm start -- --test</code></pre>
-      <p><a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">Explore Repository &rarr;</a><br/><a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/releases/tag/v0.1.0">Download v0.1.0 Release &rarr;</a></p>
+      <p>
+        <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge"><b>查看源码 &rarr;</b></a> &nbsp;|&nbsp;
+        <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/releases/tag/v0.1.0"><b>下载 v0.1.0 &rarr;</b></a>
+      </p>
     </td>
   </tr>
 </table>
 
 ---
 
-### Focus & Stack
+### 🧩 Architecture & Workflow · 核心工作流
 
-| Area | Tools & Technologies |
-| :--- | :--- |
-| **AI & Agents** | MCP (Model Context Protocol), Claude Code, Codex, DeepSeek, Ollama |
-| **Languages** | JavaScript / Node.js, TypeScript, Python, PowerShell, Bash |
-| **Workflow** | Git, GitHub Actions, Cross-platform CLI Tooling |
+```text
+  Claude Code / Codex ──(MCP stdio)──▶ simple-mcp-bridge (query_model)
+                                              │
+                                              ▼
+                                 JSON Profile / Env Override
+                                              │
+                        ┌─────────────────────┼─────────────────────┐
+                        ▼                     ▼                     ▼
+                    DeepSeek            Qwen / OpenAI          Local Ollama
+```
 
 ---
 
-### Roadmap
+### 🗺️ Roadmap · 迭代路线图
 
-- `v0.1.0` — Lightweight MCP stdio bridge, multi-model profiles, self-test & cross-platform scripts *(Released)*
-- `v0.2.0` — Built-in local file reading & context tools *(Planned)*
-- `v0.3.0` — Structured web fetch & query tools *(Planned)*
+| Version | Milestone | Status |
+| :--- | :--- | :--- |
+| **`v0.1.0`** | 极简 MCP stdio 转接桥、多模型 Profile、自检与跨平台一键脚本 | ✅ Released |
+| **`v0.2.0`** | 内置轻量本地文件读取与项目上下文查询工具 | 🚧 Planned |
+| **`v0.3.0`** | 网页内容抓取与结构化查询工具扩展 | 🗓️ Planned |
+
+---
+
+### 💡 Engineering Principles · 开发理念
+
+- **Minimal & Direct**：用最小、最直接的代码解决真实工程痛点，拒绝过度封装。
+- **Cross-Platform First**：Windows、macOS、Linux 开箱即用。
+- **Open & Practical**：聚焦真实落地的 AI Agent 协作与效率自动化。
 
 <br/>
 
 <p align="center">
-  <sub>If you find my open-source tools useful, a ⭐️ on <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">simple-mcp-bridge</a> is always appreciated.</sub>
+  <sub>Built by <b>Howard</b> · 如果项目对你有帮助，欢迎给 <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge">simple-mcp-bridge</a> 点一颗 ⭐️！</sub>
 </p>
