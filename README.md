@@ -23,10 +23,15 @@
       <h4>🚀 Quick Start · 快速开始</h4>
       <pre><code>git clone https://github.com/hanhanlaoxiaozi/simple-mcp-bridge.git
 cd simple-mcp-bridge
-npm ci
-cp config.example.json config.json
-# 先填写模型端点和凭据
-npm start -- --test</code></pre>
+npm ci</code></pre>
+      <p><b>Windows · PowerShell</b></p>
+      <pre><code>Copy-Item config.example.json config.json
+# 填写模型配置后运行
+.\start.bat --test</code></pre>
+      <p><b>macOS / Linux</b></p>
+      <pre><code>cp config.example.json config.json
+# 填写模型配置后运行
+./start.sh --test</code></pre>
       <p>
         <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge"><b>查看源码 &rarr;</b></a> &nbsp;|&nbsp;
         <a href="https://github.com/hanhanlaoxiaozi/simple-mcp-bridge/releases/tag/v0.1.0"><b>下载 v0.1.0 &rarr;</b></a>
