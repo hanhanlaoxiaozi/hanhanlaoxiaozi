@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# Hi, I'm ZH 👋
+# Hi, I'm Howard 👋
 
 **AI Agent & Lightweight Developer Tools Builder**  
 专注打造极简、开箱即用、零重依赖的 AI Agent 与 MCP 生态工具
